@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111820">
+  <meta name="description" content="Piyush Kumar is a software and AI engineering student at IIT Kanpur. Explore his work in retrieval, analytics, machine learning, and data products.">
+  <meta property="og:title" content="Piyush Kumar | Software and AI Engineering">
+  <meta property="og:description" content="Software and AI engineering, with a bias for systems you can test.">
+  <meta property="og:type" content="website">
+  <title>Piyush Kumar | Software and AI Engineering</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell" id="top">
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Piyush Kumar, home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M4 4h20v20H4zM16 16h20v20H16z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 16h8v8h-8z" fill="currentColor" class="brand-center"/></svg></span><span class="brand-name">PIYUSH KUMAR</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <a class="header-resume" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+    </header>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></nav>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-main">
+          <p class="eyebrow">Hello, I'm Piyush Kumar.</p>
+          <h1 id="hero-title">I build AI tools that <em>show their work.</em></h1>
+          <p class="hero-summary">I'm a final-year Mathematics and Scientific Computing student at IIT Kanpur. I like working where data, models, and product decisions meet. Lately, I've been building privacy-aware retrieval and a local text-to-SQL tool.</p>
+          <div class="hero-links"><a href="#work">See selected work</a><a href="mailto:kpiyush23@iitk.ac.in">Get in touch</a></div>
+        </div>
+        <aside class="hero-note" aria-label="At a glance"><span class="note-label">AT A GLANCE</span><p>Based in Kanpur, India</p><p>B.S. Mathematics and Scientific Computing, IIT Kanpur, 2027</p><p>Looking for software and AI engineering roles</p><div class="note-links"><a href="https://github.com/Piyush-Spectro" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/piyush-kumar-383069319/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></aside>
+      </section>
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-intro"><div><p class="section-label">SELECTED WORK</p><h2 id="work-title">A few things I've built.</h2></div><p>Each project has a different problem. The common thread is making the result useful and checking where it can fail.</p></div>
+        <article class="work-item featured-work">
+          <div class="work-heading"><p class="work-type">AI ENGINEERING / COURSE PROJECT</p><h3><a href="rag.html">Privacy-aware RAG</a></h3><p class="work-year">2026</p></div>
+          <div class="work-details"><p class="work-question">Can a retrieval assistant answer useful questions without seeing documents it should not see?</p><p>I compared plain vector search, a query guard, and authorization before retrieval on a synthetic holdout. The access-controlled version kept restricted documents out of model context in all 34 evaluated queries.</p><div class="proof-line"><span>Target leakage in the holdout</span><strong>15/18 <span class="proof-to">to</span> 0/18</strong></div><p class="work-tech">Python / RAG / evaluation / access control</p><div class="work-links"><a href="rag.html">Read case study</a><a href="https://github.com/Piyush-Spectro/Privacy-Aware-Retrieval" target="_blank" rel="noopener noreferrer">View code</a></div></div>
+        </article>
+        <article class="work-item query-work">
+          <div class="work-heading"><p class="work-type">AI AND DATA / INDEPENDENT PROJECT</p><h3><a href="querymind.html">QueryMind</a></h3><p class="work-year">2026</p></div>
+          <div class="work-details"><p class="work-question">Ask a database a question in plain English. See the SQL that answered it.</p><p>I built a local text-to-SQL workflow that reads a schema, validates generated queries, retries errors, and presents results with charts. QueryMind uses read-only SQLite and keeps the query visible.</p><figure class="sample-result"><figcaption>Sample query on the repository's Chinook database: artist revenue</figcaption><div><span>Iron Maiden</span><span class="bar-track"><i style="width:100%"></i></span><b>$138.60</b></div><div><span>U2</span><span class="bar-track"><i style="width:76%"></i></span><b>$105.93</b></div><div><span>Metallica</span><span class="bar-track"><i style="width:65%"></i></span><b>$90.09</b></div></figure><p class="work-tech">Python / LangGraph / SQLGlot / SQLite / Streamlit</p><div class="work-links"><a href="querymind.html">Read case study</a><a href="https://github.com/Piyush-Spectro/QueryMind" target="_blank" rel="noopener noreferrer">View code</a></div></div>
+        </article>
+        <article class="work-item compact-work"><div class="work-heading"><p class="work-type">MACHINE LEARNING / COURSE PROJECT</p><h3><a href="https://github.com/Piyush-Spectro/Spoken-Digit-Recognition" target="_blank" rel="noopener noreferrer">Spoken digit recognition</a></h3><p class="work-year">2026</p></div><div class="work-details"><p>Trained a ResNet-18 on log-Mel spectrograms to classify ten spoken digits from raw audio, without a pretrained speech encoder. The saved training log records 99.08% validation accuracy.</p><p class="work-tech">PyTorch / audio processing / model evaluation</p><div class="work-links"><a href="https://github.com/Piyush-Spectro/Spoken-Digit-Recognition" target="_blank" rel="noopener noreferrer">View code</a></div></div></article>
+        <article class="work-item compact-work"><div class="work-heading"><p class="work-type">DATA SYSTEMS / TEAM PROJECT</p><h3><a href="https://github.com/Piyush-Spectro/Mental-Health-Insights-Dashboard" target="_blank" rel="noopener noreferrer">Mental health insights</a></h3><p class="work-year">2025</p></div><div class="work-details"><p>Built a Python analytics backend for a team dashboard exploring patterns across more than 292,000 survey responses and 17 mental health attributes.</p><p class="work-tech">Python / Flask / Pandas / data visualization</p><div class="work-links"><a href="https://github.com/Piyush-Spectro/Mental-Health-Insights-Dashboard" target="_blank" rel="noopener noreferrer">View code</a></div></div></article>
+        <a class="more-work" href="https://github.com/Piyush-Spectro?tab=repositories" target="_blank" rel="noopener noreferrer">More projects on GitHub</a>
+      </section>
+      <section class="experience-section" id="experience" aria-labelledby="experience-title"><div class="section-intro"><div><p class="section-label">EXPERIENCE</p><h2 id="experience-title">Work beyond the classroom.</h2></div><p>Two internships taught me how much the details matter when other people depend on the output.</p></div><div class="experience-item"><div><p class="experience-date">JUL - SEP 2026</p><h3>Xpectra</h3><p class="experience-role">Product Management Intern</p></div><p>Worked with engineers on a real-time telemetry platform across 15 sensor testbeds. Automated sensor data processing and quality checks, cutting latency by 35% and contributing to 40% faster insights turnaround.</p></div><div class="experience-item"><div><p class="experience-date">MAY - JUL 2025</p><h3>SaffronAI</h3><p class="experience-role">Data Analyst Intern</p></div><p>Built Python data pipelines and analyzed more than 200 investment portfolios. The reports and dashboards contributed to a 28% increase in report engagement.</p></div></section>
+      <section class="about-section" id="about" aria-labelledby="about-title"><div><p class="section-label">A LITTLE MORE ABOUT ME</p><h2 id="about-title">I care about the details.</h2></div><div class="about-copy"><p>My work moves between machine learning, data systems, and product thinking. I enjoy the full path from a rough question to something a person can use, especially when the system needs to explain its answer.</p><p>Outside code, I've led teams at major IIT cultural events, mentored students in game theory, and won gold in dance at Inter IIT Cultural Meet 2024. I bring the same energy to working with people as I do to building things.</p><div class="about-facts"><div><span>TOOLS I USE</span><p>Python, C++, SQL, PyTorch, Scikit-learn, Pandas, LangGraph, Flask, Streamlit, Git</p></div><div><span>EDUCATION</span><p>B.S. Mathematics and Scientific Computing<br>Indian Institute of Technology Kanpur<br>2023 - 2027</p></div></div></div></section>
+      <section class="contact-section" id="contact" aria-labelledby="contact-title"><p class="section-label">CONTACT</p><h2 id="contact-title">Have something in mind?</h2><p>I'm interested in software engineering, applied AI, and thoughtful teams. I'd be glad to hear what you're building.</p><a class="contact-email" href="mailto:kpiyush23@iitk.ac.in">kpiyush23@iitk.ac.in</a><div class="contact-links"><a href="https://github.com/Piyush-Spectro" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/piyush-kumar-383069319/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></div></section>
+    </main>
+    <footer class="site-footer"><span>(c) <span id="year">2026</span> Piyush Kumar</span><a href="#top">Back to top</a></footer>
+  </div>
+</body>
+</html>
